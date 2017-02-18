@@ -2,3 +2,4 @@
 * [Reakt Guava Bridge](http://advantageous.github.io/reakt-guava/)
 * [QBit Reactive Microservices](http://advantageous.github.io/qbit/)
 * [Reactive Microservices](http://www.mammatustech.com/reactive-microservices)
+* [AWS Cassandra Support](http://cloudurable.com/subscription_support_benefits_cassandra/index.html)
